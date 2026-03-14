@@ -1,0 +1,42 @@
+[
+    {
+        "Departamento": "HUILA",
+        "Cantidad_Votantes_Hombres": 8000,
+        "Cantidad_Votantes_Mujeres": 9000,
+        "Total_Votantes": 17000,
+        "Porcentaje_Hombres": 0.47,
+        "Porcentaje_Mujeres": 0.53
+    },
+    {
+        "Departamento": "VALLE",
+        "Cantidad_Votantes_Hombres": 7000,
+        "Cantidad_Votantes_Mujeres": 7200,
+        "Total_Votantes": 14200,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "TOLIMA",
+        "Cantidad_Votantes_Hombres": 2000,
+        "Cantidad_Votantes_Mujeres": 2100,
+        "Total_Votantes": 4100,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "SANTANDER",
+        "Cantidad_Votantes_Hombres": 9000,
+        "Cantidad_Votantes_Mujeres": 9500,
+        "Total_Votantes": 18500,
+        "Porcentaje_Hombres": 0.49,
+        "Porcentaje_Mujeres": 0.51
+    },
+    {
+        "Departamento": "CAQUETA",
+        "Cantidad_Votantes_Hombres": 1000,
+        "Cantidad_Votantes_Mujeres": 1200,
+        "Total_Votantes": 2200,
+        "Porcentaje_Hombres": 0.45,
+        "Porcentaje_Mujeres": 0.55
+    }
+]
